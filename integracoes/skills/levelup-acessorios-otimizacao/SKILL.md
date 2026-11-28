@@ -26,7 +26,7 @@ Por isso, **não piore a forma para economizar triângulos** e não escreva avis
 
 ## Geometria editável
 
-O menu de peças arredondadas foi removido. Não recomendar round_part para novas criações. Arquivos antigos continuam compatíveis. Use primitivas e CSG conforme levelup-detalhamento; para cabelo, leia o tutorial cabelos-modelados.md de levelup-acessorios. Ball de Part é esférica: para elipsoides, converter em UnionOperation antes de escalar de forma não uniforme.
+O menu de peças arredondadas foi removido. Não recomendar round_part para novas criações. Arquivos antigos continuam compatíveis. Use primitivas e CSG conforme levelup-detalhamento; para cabelo, leia o tutorial cabelos-modelados.md de levelup-acessorios. Para cabelo, usar hair_style e volumes contínuos; não repetir elipsoides como mechas. Ball de Part é esférica e Size desigual não vira elipsoide.
 
 ## Regras
 
