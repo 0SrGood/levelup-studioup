@@ -8,6 +8,13 @@
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
+  "handle_links": "preferred",
   "orientation": "landscape",
   "background_color": "#101015",
   "theme_color": "#101015",
